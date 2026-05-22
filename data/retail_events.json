@@ -1,0 +1,88 @@
+{
+  "events": [
+    {
+      "id": "evt-1001",
+      "scenarioId": "mall_surge",
+      "timestamp": "2026-06-10T18:04:00Z",
+      "source": "occupancy",
+      "zone": "Atrium North",
+      "severity": "high",
+      "title": "Footfall exceeds safe operating target",
+      "detail": "Entry beacons report 142 percent of forecast during the watch-party opening window.",
+      "tags": ["crowd", "world-cup", "safety"],
+      "metrics": { "riskScore": 86, "waitMinutes": 19, "occupancyPercent": 142 }
+    },
+    {
+      "id": "evt-1002",
+      "scenarioId": "mall_surge",
+      "timestamp": "2026-06-10T18:07:00Z",
+      "source": "pos",
+      "zone": "Food Hall",
+      "severity": "medium",
+      "title": "Queue times rising at anchor tenants",
+      "detail": "Three food tenants show checkout wait estimates above fifteen minutes.",
+      "tags": ["queue", "tenant", "revenue"],
+      "metrics": { "riskScore": 63, "waitMinutes": 22, "tenantCount": 3 }
+    },
+    {
+      "id": "evt-1003",
+      "scenarioId": "mall_surge",
+      "timestamp": "2026-06-10T18:09:00Z",
+      "source": "maintenance",
+      "zone": "West Escalator",
+      "severity": "high",
+      "title": "Escalator fault during surge window",
+      "detail": "Escalator controller produced two stop-start faults and pushed crowds toward the narrow stairwell.",
+      "tags": ["facility", "safety", "crowd"],
+      "metrics": { "riskScore": 91, "waitMinutes": 7, "faultCount": 2 }
+    },
+    {
+      "id": "evt-1004",
+      "scenarioId": "mall_surge",
+      "timestamp": "2026-06-10T18:12:00Z",
+      "source": "tenant-chat",
+      "zone": "Atrium North",
+      "severity": "medium",
+      "title": "Tenant requests crowd-flow guidance",
+      "detail": "Store manager asks whether temporary signage can redirect guests to the south entrance.",
+      "tags": ["tenant", "communications", "crowd"],
+      "metrics": { "riskScore": 58, "waitMinutes": 13 }
+    },
+    {
+      "id": "evt-2001",
+      "scenarioId": "energy_drift",
+      "timestamp": "2026-06-10T15:10:00Z",
+      "source": "hvac",
+      "zone": "Cinema Wing",
+      "severity": "high",
+      "title": "Air handler energy draw drifts above baseline",
+      "detail": "Power draw is 31 percent over model while occupancy is below forecast.",
+      "tags": ["hvac", "energy", "facility"],
+      "metrics": { "riskScore": 78, "energyDeltaPercent": 31, "waitMinutes": 4 }
+    },
+    {
+      "id": "evt-2002",
+      "scenarioId": "energy_drift",
+      "timestamp": "2026-06-10T15:16:00Z",
+      "source": "tenant-chat",
+      "zone": "Cinema Wing",
+      "severity": "medium",
+      "title": "Comfort complaints from two tenants",
+      "detail": "Tenants report warm airflow and ask for an ETA before the evening rush.",
+      "tags": ["comfort", "complaint", "tenant"],
+      "metrics": { "riskScore": 61, "complaintCount": 2, "waitMinutes": 18 }
+    },
+    {
+      "id": "evt-2003",
+      "scenarioId": "energy_drift",
+      "timestamp": "2026-06-10T15:22:00Z",
+      "source": "work-orders",
+      "zone": "Cinema Wing",
+      "severity": "low",
+      "title": "Recent damper inspection noted sticking actuator",
+      "detail": "Technician note from last week flagged a damper actuator that may need replacement.",
+      "tags": ["maintenance", "hvac", "history"],
+      "metrics": { "riskScore": 46, "waitMinutes": 6 }
+    }
+  ]
+}

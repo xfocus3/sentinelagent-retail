@@ -1,0 +1,22 @@
+{
+  "name": "sentinelagent-retail",
+  "version": "1.0.0",
+  "description": "Gemini-powered Google Cloud Agent Builder concept with Elastic MCP tools for brick-and-mortar retail operations.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "google-cloud",
+    "gemini",
+    "agent-builder",
+    "elastic",
+    "mcp",
+    "retail-operations"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

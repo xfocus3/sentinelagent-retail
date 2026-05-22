@@ -1,0 +1,20 @@
+{
+  "scenarios": [
+    {
+      "id": "mall_surge",
+      "name": "World Cup Watch Party Surge",
+      "mission": "Keep a mall watch-party event safe and commercially healthy while crowds, queues, and tenant requests change in real time.",
+      "query": "crowd queue tenant facility",
+      "primaryCommunity": "Retail operations teams, small tenants, security desks, and guests at high-traffic malls.",
+      "track": "Elastic"
+    },
+    {
+      "id": "energy_drift",
+      "name": "Energy Drift and Comfort Complaints",
+      "mission": "Reduce wasted energy without ignoring comfort and safety complaints from affected tenants.",
+      "query": "hvac energy comfort complaint",
+      "primaryCommunity": "Facility managers and tenants in older brick-and-mortar retail centers.",
+      "track": "Elastic"
+    }
+  ]
+}

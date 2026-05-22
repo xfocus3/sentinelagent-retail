@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SentinelAgent Retail</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <div>
+            <strong>SentinelAgent</strong>
+            <span>Retail ops</span>
+          </div>
+        </div>
+        <nav class="side-nav">
+          <a class="active" href="#overview">Overview</a>
+          <a href="#plan">Agent plan</a>
+          <a href="#evidence">Evidence</a>
+          <a href="#memory">Memory</a>
+        </nav>
+        <div class="track-badge">
+          <span>Elastic track</span>
+          <strong>MCP tool layer</strong>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Google Cloud Rapid Agent Hackathon</p>
+            <h1>SentinelAgent Retail</h1>
+          </div>
+          <button id="run-agent" class="primary-action" type="button">Run agent</button>
+        </header>
+
+        <section class="control-strip" aria-label="Scenario controls">
+          <div>
+            <label for="scenario-set">Mission</label>
+            <div id="scenario-set" class="segmented" role="group" aria-label="Mission selector"></div>
+          </div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="runtime-mode">Local sample</span>
+          </div>
+        </section>
+
+        <section id="overview" class="kpi-grid" aria-label="Operational summary">
+          <article class="kpi">
+            <span>Priority</span>
+            <strong id="kpi-priority">--</strong>
+          </article>
+          <article class="kpi">
+            <span>Confidence</span>
+            <strong id="kpi-confidence">--</strong>
+          </article>
+          <article class="kpi">
+            <span>Evidence</span>
+            <strong id="kpi-evidence">--</strong>
+          </article>
+          <article class="kpi">
+            <span>Median wait</span>
+            <strong id="kpi-wait">--</strong>
+          </article>
+        </section>
+
+        <section class="layout-grid">
+          <article id="plan" class="panel plan-panel">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">Gemini 3 planning pass</p>
+                <h2 id="mission-title">Agent mission</h2>
+              </div>
+              <span id="generated-at" class="timestamp">Not run</span>
+            </div>
+            <p id="mission-copy" class="mission-copy skeleton">Loading mission context</p>
+            <ol id="action-list" class="action-list"></ol>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">Elastic ES|QL rollup</p>
+                <h2>Signal mix</h2>
+              </div>
+            </div>
+            <div id="zone-chart" class="zone-chart" aria-label="Events by zone"></div>
+            <div id="source-tags" class="source-tags"></div>
+          </article>
+
+          <article id="evidence" class="panel evidence-panel">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">Retrieved through MCP tools</p>
+                <h2>Evidence queue</h2>
+              </div>
+            </div>
+            <div id="evidence-list" class="evidence-list"></div>
+          </article>
+
+          <article id="memory" class="panel memory-panel">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">Agent memory</p>
+                <h2>Decision record</h2>
+              </div>
+            </div>
+            <dl class="memory-list">
+              <div>
+                <dt>Storage</dt>
+                <dd id="memory-storage">--</dd>
+              </div>
+              <div>
+                <dt>Memory key</dt>
+                <dd id="memory-key">--</dd>
+              </div>
+              <div>
+                <dt>Guardrails</dt>
+                <dd id="guardrails">--</dd>
+              </div>
+            </dl>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
